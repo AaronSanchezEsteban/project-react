@@ -1,21 +1,9 @@
-import { useState } from "react";
-import { Box, Button, TextField, Typography, InputAdornment, IconButton } from "@mui/material";
-import { AccountCircle, Lock, Visibility, VisibilityOff } from "@mui/icons-material";
-import "./App.css";
+import Login from './views/Login';
 
-function Header({ titulo, children }) {
+function App(){
   return (
-    <div className="contend-header">
-      <h3>{titulo}</h3>
-      <div>{children}</div>
-    </div>
+    <Login/>
   );
 }
 
-export default function App() {
-  return (
-    <Header titulo="Sección de Inicio">
-      <p>Este es el contenido que va dentro del children del header.</p>
-    </Header>
-  );
-}
+export default App;

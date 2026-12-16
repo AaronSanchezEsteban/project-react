@@ -1,8 +1,20 @@
-.contend-header {
-    width: 5vw;
-    height: 5vw;
+.page-wrapper {
     display: flex;
+    padding: 20px;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+}
+
+.title {
+    font-weight: bold;
+    text-align: center;
+    color: #1e293b;
+}
+
+.subtitle{
+    text-align: center;
     color: #ffffff;
-    font-size: 14px;
-    background-color: #272626;
+    margin-bottom: 10px;
 }

@@ -13,8 +13,7 @@
   width: 100%;
   padding: 40px;
   border-radius: 24px;
-  background: radial-gradient(circle at 0% 0%, #1e3c72 0%, #2a5298 50%, #131a26 100%);
-  /* Efecto de cristal (Glassmorphism) */
+  background: radial-gradient(circle at 0% 0%, #f7c852de 0%, #aa8d7060 50%, #f7c852de 100%);
   background-color: rgba(255, 255, 255, 0.08);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
@@ -37,54 +36,51 @@
 
 .subtitle {
   text-align: center;
-  color: rgba(255, 255, 255, 0.6);
+  color: rgb(255, 255, 255);
   margin: 0 0 16px 0;
 }
 
-/* Customización del TextField de Material UI mediante clases CSS globales */
 .glass-card .MuiOutlinedInput-root {
   color: #ffffff !important;
   border-radius: 12px !important;
-  background-color: rgba(255, 255, 255, 0.05) !important;
+  background-color: rgba(249, 180, 7, 0.179) !important;
 }
 
 .glass-card .MuiOutlinedInput-root fieldset {
-  border-color: rgba(255, 255, 255, 0.2) !important;
+  border-color: rgb(255, 255, 255) !important;
 }
 
 .glass-card .MuiOutlinedInput-root:hover fieldset {
-  border-color: rgba(255, 255, 255, 0.4) !important;
+  border-color: rgb(255, 255, 255) !important;
 }
 
 .glass-card .MuiOutlinedInput-root.Mui-focused fieldset {
-  border-color: #3a86ff !important;
+  border-color: #fbfbfb !important;
 }
 
 .glass-card .MuiInputLabel-root {
-  color: rgba(255, 255, 255, 0.6) !important;
+  color: rgb(255, 255, 255) !important;
 }
 
 .glass-card .MuiInputLabel-root.Mui-focused {
-  color: #3a86ff !important;
+  color: #ffffff !important;
 }
 
 .glass-card .MuiSvgIcon-root {
-  color: rgba(255, 255, 255, 0.5) !important;
+  color: rgb(255, 255, 255) !important;
 }
 
-/* Botón estilizado moderno */
 .submit-button {
   padding: 14px 0 !important;
   border-radius: 12px !important;
   font-weight: 700 !important;
   font-size: 1rem !important;
   text-transform: none !important;
-  background: linear-gradient(90deg, #3a86ff 0%, #00b4d8 100%) !important;
-  box-shadow: 0px 8px 20px rgba(58, 134, 255, 0.3) !important;
+  background: linear-gradient(90deg, #b3972893 0%, #b3972893 100%) !important;
   transition: transform 0.2s, box-shadow 0.2s !important;
 }
 
 .submit-button:hover {
   transform: translateY(-1px);
-  box-shadow: 0px 12px 24px rgba(58, 134, 255, 0.4) !important;
+  box-shadow: 0px 12px 24px rgba(244, 199, 65, 0.989)  !important;
 }
